@@ -1,10 +1,10 @@
 Welcome to the Mysocialnetwork wiki!
 
 **Current status:**
-­* A signup form with validation check for user input
-* ­ A sign in form with validation check for user input
-* ­ User's homepage: can post status, like/unlike them, post comments and like/unlike them ­ Go to another user's page by searching them by their name
-* ­ Logout
+* ­A signup form with validation check for user input
+* A sign in form with validation check for user input
+*  User's homepage: can post status, like/unlike them, post comments and like/unlike them ­ Go to another user's page by searching them by their name
+*  Logout
 
 
 **To do:**
